@@ -1,16 +1,33 @@
-## Hi there 👋
+# Thanh Nguyen
 
-<!--
-**ThanhWill/ThanhWill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer  
+Focused on clean code, long-term maintainability, and reliable systems.
 
-Here are some ideas to get you started:
+🐱💨 quietly moving forward
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+I have 5+ years of experience working on production web applications.  
+I care about clarity, stability, and building software that is easy to maintain over time.
+
+I prefer simple, pragmatic solutions and enjoy improving existing systems more than chasing trends.
+
+---
+
+## What I work with
+
+- JavaScript / TypeScript
+- React, Angular, Next.js
+- Node.js, NestJS, Express
+- REST APIs, GraphQL
+- PostgreSQL, MySQL
+
+---
+
+---
+
+## Just a small running cat
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="220" />

@@ -1,4 +1,4 @@
-# Thanh Nguyen
+# Willson Nguyen
 
 Senior Software Engineer  
 Focused on clean code, long-term maintainability, and reliable systems.
@@ -23,8 +23,6 @@ I prefer simple, pragmatic solutions and enjoy improving existing systems more t
 - Node.js, NestJS, Express
 - REST APIs, GraphQL
 - PostgreSQL, MySQL
-
----
 
 ---
 
